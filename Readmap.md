@@ -1,5 +1,3 @@
-# Roadmap
-
 * Add more filetypes ref: https://github.com/angular/angular-cli/tree/main/packages/schematics/angular
   * Pipe
   * directive
